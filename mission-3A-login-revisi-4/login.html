@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video-Belajar login</title>
+    <link rel="stylesheet" href="./css/login.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-wrapper">
+        <img
+          src="./image/Navigation.png"
+          alt="Logo video belajar"
+          class="logo" />
+      </div>
+    </header>
+    <main class="main">
+      <form>
+        <div class="card">
+          <h1 class="title">Masuk ke Akun</h1>
+          <p class="subtitle">Yuk, lanjutkan belajarmu di videobelajar.</p>
+        </div>
+        <div class="form-label">
+          <label for="email" class="label-email"
+            >E-Mail<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="masukkan email"
+            required />
+        </div>
+        <div class="form-label">
+          <label for="password" class="label-password"
+            >Kata Sandi<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="masukkan kata  sandi"
+            required />
+          <img src="./image/mdi_eye-off.png" alt="" class="eye-btn" />
+        </div>
+        <span class="lupa-pw"
+          ><a href="#" title="Lupa Password">Lupa Password?</a></span
+        >
+
+        <div>
+          <button
+            type="submit"
+            formaction="/mission-3A-mainpage/mainpage.html"
+            class="btn-masuk">
+            Masuk
+          </button>
+          <a
+            href="/mission-3A-register-revisi-2/register.html"
+            class="btn-daftar">
+            Daftar
+          </a>
+        </div>
+        <p class="divider">atau</p>
+        <div>
+          <button type="button" class="btn-google">
+            <img
+              src="./image/google.png"
+              alt="logo-google"
+              class="logo-google" />
+          </button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

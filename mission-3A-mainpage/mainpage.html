@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>videobelajar homepage</title>
+    <link href="css/mainpage.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo-wrapper">
+        <img src="./image/Logo.png" alt="Logo video belajar" class="logo" />
+      </div>
+
+      <div class="nav-right">
+        <a href="#" class="nav-kategori">Kategori</a>
+        <img src="./image/Avatar.png" alt="Foto Profil" class="profile-photo" />
+      </div>
+
+      <input type="checkbox" id="menuToggle" class="menu-toggle-checkbox" />
+      <label for="menuToggle" class="hamburger-btn">
+        <span class="sr-only">Buka menu navigasi</span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </label>
+
+      <nav class="mobile-menu" aria-label="mobile-navigation">
+        <a href="#">Kategori</a>
+        <a href="#">Semua Kelas</a>
+        <a href="#">Pemasaran</a>
+        <a href="#">Desain</a>
+        <a href="#">Profil Saya</a>
+      </nav>
+    </header>
+    <main class="container-main">
+      <section class="hero">
+        <h1 class="title">
+          Revolusi Pembelajaran: Temukan Ilmu Baru melalui Platform Video
+          Interaktif!
+        </h1>
+        <p class="subtitle">
+          Temukan ilmu baru yang menarik dan mendalam melalui koleksi video
+          pembelajaran berkualitas tinggi. Tidak hanya itu, Anda juga dapat
+          berpartisipasi dalam latihan interaktif yang akan meningkatkan
+          pemahaman Anda.
+        </p>
+        <button type="button" class="section-btn">
+          Temukan Video Course untuk Dipelajari!
+        </button>
+      </section>
+      <div class="section-container koleksi-heading">
+        <h2>Koleksi Video Pembelajaran Unggulan</h2>
+        <p>Jelajahi Dunia Pengetahuan Melalui Pemilihan Kami!</p>
+      </div>
+      <div class="section-container">
+        <nav class="kategori-nav" aria-label="course-navigation">
+          <ul class="kategori-list">
+            <li>
+              <input
+                type="radio"
+                name="kategori"
+                id="kat-semua"
+                class="kategori-radio"
+                checked />
+              <label for="kat-semua" class="kategori-item">Semua Kelas</label>
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="kategori"
+                id="kat-pemasaran"
+                class="kategori-radio" />
+              <label for="kat-pemasaran" class="kategori-item">Pemasaran</label>
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="kategori"
+                id="kat-desain"
+                class="kategori-radio" />
+              <label for="kat-desain" class="kategori-item">Desain</label>
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="kategori"
+                id="kat-pengembangan"
+                class="kategori-radio" />
+              <label for="kat-pengembangan" class="kategori-item"
+                >Pengembangan Diri</label
+              >
+            </li>
+            <li>
+              <input
+                type="radio"
+                name="kategori"
+                id="kat-bisnis"
+                class="kategori-radio" />
+              <label for="kat-bisnis" class="kategori-item">Bisnis</label>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <section class="kelas-list section-container">
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-1.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-1.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-2.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-2.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-3.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-3.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-4.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-4.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-5.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-5.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-6.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-6.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-7.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-7.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+        <div class="kelas-card">
+          <img
+            src="./image/main-bg-8.jpg"
+            alt="kelas Big 4 Auditor Financial Analyst"
+            class="kelas-img" />
+          <h3 class="kelas-title">Big 4 Auditor Financial Analyst</h3>
+          <p class="kelas-desc">
+            Mulai transformasi dengan instruktur profesional, harga yang
+            terjangkau, dan...
+          </p>
+          <div class="kelas-mentor">
+            <img
+              src="./image/pp-8.png"
+              alt="Jenna Ortega"
+              class="mentor-avatar" />
+            <div>
+              <p class="mentor-name">Jenna Ortega</p>
+              <p class="mentor-role">Senior Accountant di Gojek</p>
+            </div>
+          </div>
+          <div class="kelas-footer">
+            <span class="rating">★★★☆☆ 3.5 (86)</span>
+            <span class="harga">Rp 300K</span>
+          </div>
+        </div>
+      </section>
+      <section class="newsletter-section section-container">
+        <div class="newsletter-box">
+          <form class="newsletter-form">
+            <p class="newsletter-label">NEWSLETTER</p>
+            <h2 class="newsletter-title">Mau Belajar Lebih Banyak?</h2>
+            <p class="newsletter-desc">
+              Daftarkan dirimu untuk mendapatkan informasi terbaru dan penawaran
+              spesial dari program-program terbaik hariesok.id
+            </p>
+            <div class="newsletter-input-group">
+              <input
+                type="email"
+                placeholder="masukkan email"
+                class="newsletter-input"
+                required />
+              <button type="submit" class="newsletter-btn">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img
+            src="./image/Logo.png"
+            alt="Logo video belajar"
+            class="footer-logo" />
+          <p class="footer-tagline">
+            Gali Potensi Anda Melalui Pembelajaran Video di hariesok.id!
+          </p>
+          <p class="footer-address">
+            Jl. Usman Effendi No. 50 Lowokwaru, Malang
+          </p>
+          <p class="footer-phone">+62-877-7123-1234</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Kategori</h4>
+            <a href="#">Digital &amp; Teknologi</a>
+            <a href="#">Pemasaran</a>
+            <a href="#">Manajemen Bisnis</a>
+            <a href="#">Pengembangan Diri</a>
+            <a href="#">Desain</a>
+          </div>
+          <div class="footer-col">
+            <h4>Perusahaan</h4>
+            <a href="#">Tentang Kami</a>
+            <a href="#">FAQ</a>
+            <a href="#">Kebijakan Privasi</a>
+            <a href="#">Ketentuan Layanan</a>
+            <a href="#">Bantuan</a>
+          </div>
+          <div class="footer-col">
+            <h4>Komunitas</h4>
+            <a href="#">Tips Sukses</a>
+            <a href="#">Blog</a>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy;2023 Gerobak Sayur All Rights Reserved.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn" class="social-icon">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2">
+              <path
+                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

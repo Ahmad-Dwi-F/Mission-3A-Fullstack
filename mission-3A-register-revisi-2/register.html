@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video-Belajar Registrasi</title>
+    <link rel="stylesheet" href="./css/register.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo-wrapper">
+        <img
+          src="./image/Navigation.png"
+          alt="Logo video belajar"
+          class="logo" />
+      </div>
+    </header>
+    <main class="main">
+      <form>
+        <div class="card">
+          <h1 class="title">Pendaftaran Akun</h1>
+          <p class="subtitle">Yuk, daftarkan akunmu sekarang juga.</p>
+        </div>
+        <div class="form-label">
+          <label for="namalengkap" class="label-nama-lengkap"
+            >Nama Lengkap<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="text"
+            id="namalengkap"
+            name="namalengkap"
+            placeholder="masukkan nama lengkap"
+            required />
+        </div>
+        <div class="form-label">
+          <label for="email" class="label-email"
+            >E-Mail<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="masukkan email"
+            required />
+        </div>
+        <div class="form-label">
+          <label for="jenisKelamin"
+            >Jenis Kelamin <span class="req">*</span></label
+          >
+          <select
+            id="jenisKelamin"
+            name="jenisKelamin"
+            class="kolom-label"
+            required>
+            <option value="" disabled selected>Pilih Jenis Kelamin</option>
+            <option value="pria">Pria</option>
+            <option value="wanita">Wanita</option>
+          </select>
+        </div>
+        <div class="form-label">
+          <label for="noHp">No. Hp <span class="req">*</span></label>
+          <div class="phone-input-group">
+            <button type="button" class="phone-prefix" id="phonePrefixBtn">
+              <img src="./image/Logo.png" alt="Indonesia" class="flag-icon" />
+              <span>+62</span>
+              <svg
+                class="chevron-icon"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#666"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <input
+              class="kolom-hp"
+              type="tel"
+              id="noHp"
+              name="noHp"
+              placeholder="masukkan No. Hp"
+              required />
+          </div>
+        </div>
+        <div class="form-label">
+          <label for="password" class="label-password"
+            >Kata Sandi<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="masukkan kata sandi"
+            required />
+          <img src="./image/mdi_eye-off.png" alt="" class="eye-btn" />
+        </div>
+        <div class="form-label">
+          <label for="confirm-password" class="label-confirm-password"
+            >Konfirmasi Kata Sandi<span class="req">*</span></label
+          >
+          <input
+            class="kolom-label"
+            type="password"
+            id="confirm-password"
+            name="confirm-password"
+            placeholder="masukkan konfirmasi kata sandi"
+            required />
+          <img src="./image/mdi_eye-off.png" alt="" class="eye-btn" />
+        </div>
+        <span class="lupa-pw"
+          ><a href="#" title="Lupa Password">Lupa Password?</a></span
+        >
+
+        <div>
+          <button
+            type="submit"
+            formaction="/mission-3A-mainpage/mainpage.html"
+            class="btn-daftar">
+            Daftar
+          </button>
+          <a href="/mission-3A-login-revisi-4/login.html" class="btn-masuk">
+            Masuk
+          </a>
+        </div>
+        <p class="divider">atau</p>
+        <div>
+          <button type="button" class="btn-google">
+            <img
+              src="./image/google.png"
+              alt="logo-google"
+              class="logo-google" />
+          </button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
